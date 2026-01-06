@@ -1,3 +1,5 @@
+'use client';
+
 export default function Navbar() {
     return (
         <nav className="flex justify-between items-center px-6 py-4 bg-zinc-950">

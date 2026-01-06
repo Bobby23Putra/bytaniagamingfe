@@ -1,3 +1,5 @@
+'use client';
+
 const games = [
     "Gacha 🎰",
     "RPG ⚔️",

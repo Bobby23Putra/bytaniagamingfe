@@ -1,3 +1,5 @@
+'use client';
+
 export default function VideoSection() {
     return (
         <section className="px-6 py-12">
@@ -9,7 +11,7 @@ export default function VideoSection() {
                 {/* Replace src with your video */}
                 <iframe
                     className="w-full aspect-video rounded"
-                    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                    src="https://www.youtube.com/embed/0Izwd4MLps8"
                     allowFullScreen
                 />
             </div>
